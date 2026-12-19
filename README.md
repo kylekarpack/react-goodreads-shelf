@@ -6,6 +6,12 @@
 
 **Why:** Goodreads removed anonymous public access to shelf data. The `/review/list` shelf page this component scraped now redirects unauthenticated visitors to sign in, the shelf RSS feeds (`/review/list_rss`) have been removed (404 across all users), individual review pages are login-walled, and the old developer API was shut down in 2020. The only remaining public surface is a 5-book embed widget (`/review/grid_widget`), which does not support pagination, ratings, authors, or dates, which is not enough to power this component.
 
+### Alternatives
+
+If you use [Hardcover](https://hardcover.app/), consider [react-hardcover-shelf](https://github.com/kylekarpack/react-hardcover-shelf) instead.
+
+## Documentation
+
 Preview
 
 ![Example image](/sample/sample.png)
